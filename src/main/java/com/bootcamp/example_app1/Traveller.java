@@ -9,6 +9,10 @@ public class Traveller {
         this.vehicle = vehicle;
     }
 
+    public void setVehicle(Vehicle vehicle) {
+        this.vehicle = vehicle;
+    }
+
     public Double move(Integer km) {
         System.out.println("viajando " + km);
         Double cost = vehicle.move(km);

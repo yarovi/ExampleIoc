@@ -1,21 +1,5 @@
 package com.bootcamp.example_app1;
 
-public class Vehicle {
-    private String license;;
-    private String description;
-
-    public Vehicle(String license, String description) {
-        this.license = license;
-        this.description = description;
-    }
-    public Double move (Integer km) {
-        System.out.println("Desplazandoce: " + this.toString());
-        return Math.random() * km;
-    }
-
-    @Override
-    public String toString() {
-        return "Vehicle [license=" + license +
-                ", description=" + description + "]";
-    }
+public interface Vehicle {
+    public Double move (Integer km);
 }
